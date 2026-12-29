@@ -5,10 +5,12 @@
   },
   {
     "repository": "LineageOS/android_hardware_pixelworks_interfaces",
-    "target_path": "hardware/pixelworks/interfaces"
+    "target_path": "hardware/pixelworks/interfaces",
+    "branch": "lineage-24.0"
   },
   {
-    "repository": "PixelOS-balese/vendor_realme_balese",
+    "remote": "gitlab",
+    "repository": "NoPrincessHere/proprietary_vendor_realme_balese",
     "target_path": "vendor/realme/balese"
   }
 ]
